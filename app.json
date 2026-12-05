@@ -5,19 +5,19 @@
     "mac": {
       "minimum_version": "0.2.1",
       "notes": {
-        "en": "Firmware updates are less likely to be interrupted: CR-Desktop now keeps your computer awake during an update. The screens before and during an update also remind you to close any phone app connected to the watch, how to return to the watch face, and not to restart the watch while it updates.",
-        "zh-TW": "韌體更新更不容易中斷：更新期間 CR-Desktop 會讓電腦保持清醒。開始更新前與更新中的畫面也補上提醒：關掉手機上連手錶的 App、怎麼回到錶面、手錶更新中不要讓它重新開機。"
+        "en": "You can now see dives imported from Dive Story app screenshots. After you import them in the web version, they appear in the dive list and details, and the details show the saved screenshots. You can hide them or export them to UDDF or Excel. The “Import from Dive Story” button opens the web version, where you pick phone screenshots.",
+        "zh-TW": "可以看從 Dive Story App 截圖匯入的潛水紀錄：在網頁版匯入後，清單與明細就看得到，明細也會顯示保存的截圖；可以隱藏，也可以匯出成 UDDF 或 Excel。按〔從 Dive Story 匯入〕會打開網頁版，在那裡選手機截圖。"
       },
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     "windows": {
       "notes": {
-        "en": "The first Windows version (Windows 10 and 11, 64-bit), with the same features as the Mac version.",
-        "zh-TW": "第一個 Windows 版（Windows 10、11，64 位元），功能和 Mac 版相同。"
+        "en": "You can now see dives imported from Dive Story app screenshots. After you import them in the web version, they appear in the dive list and details, and the details show the saved screenshots. You can hide them or export them to UDDF or Excel. The “Import from Dive Story” button opens the web version, where you pick phone screenshots.",
+        "zh-TW": "可以看從 Dive Story App 截圖匯入的潛水紀錄：在網頁版匯入後，清單與明細就看得到，明細也會顯示保存的截圖；可以隱藏，也可以匯出成 UDDF 或 Excel。按〔從 Dive Story 匯入〕會打開網頁版，在那裡選手機截圖。"
       },
-      "version": "0.2.3"
+      "version": "0.2.4"
     }
   },
-  "published_at": "2026-12-01T05:50:07Z",
-  "sequence": 5
+  "published_at": "2026-12-05T01:46:29Z",
+  "sequence": 6
 }
