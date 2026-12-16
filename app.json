@@ -5,10 +5,10 @@
     "mac": {
       "minimum_version": "0.2.1",
       "notes": {
-        "en": "You can now see dives imported from Dive Story app screenshots. After you import them in the web version, they appear in the dive list and details, and the details show the saved screenshots. You can hide them or export them to UDDF or Excel. The “Import from Dive Story” button opens the web version, where you pick phone screenshots.",
-        "zh-TW": "可以看從 Dive Story App 截圖匯入的潛水紀錄：在網頁版匯入後，清單與明細就看得到，明細也會顯示保存的截圖；可以隱藏，也可以匯出成 UDDF 或 Excel。按〔從 Dive Story 匯入〕會打開網頁版，在那裡選手機截圖。"
+        "en": "New Tides page: pick a recent dive location, search for a dive spot, or enter coordinates to see high and low tide times for seven days and the day's tide curve, with no internet connection needed. Tide forecasts are for reference only; not for navigation. Fixed: if files in your dive library folder are deleted or replaced by an older backup while CR-Desktop is open, syncing no longer skips the missing dives as already saved; it downloads them again.",
+        "zh-TW": "新增「潮汐」頁：選最近潛水的位置、搜尋潛點，或輸入座標，就能看七天的滿潮與乾潮時間，以及當天的潮高曲線，不用連網路。潮汐預報僅供參考，不可用於航行。修正：CR-Desktop 開著時，如果日誌資料夾裡的檔案被刪掉或換成較舊的備份，同步不會再把已經不在的日誌當成「已有」而略過，會重新下載。"
       },
-      "version": "0.2.4"
+      "version": "0.2.5"
     },
     "windows": {
       "notes": {
@@ -18,6 +18,6 @@
       "version": "0.2.4"
     }
   },
-  "published_at": "2026-12-05T01:46:29Z",
-  "sequence": 6
+  "published_at": "2026-12-16T02:48:26Z",
+  "sequence": 7
 }
