@@ -5,10 +5,10 @@
     "mac": {
       "minimum_version": "0.2.1",
       "notes": {
-        "en": "New Tides page: pick a recent dive location, search for a dive spot, or enter coordinates to see high and low tide times for seven days and the day's tide curve, with no internet connection needed. Tide forecasts are for reference only; not for navigation. Fixed: if files in your dive library folder are deleted or replaced by an older backup while CR-Desktop is open, syncing no longer skips the missing dives as already saved; it downloads them again.",
-        "zh-TW": "新增「潮汐」頁：選最近潛水的位置、搜尋潛點，或輸入座標，就能看七天的滿潮與乾潮時間，以及當天的潮高曲線，不用連網路。潮汐預報僅供參考，不可用於航行。修正：CR-Desktop 開著時，如果日誌資料夾裡的檔案被刪掉或換成較舊的備份，同步不會再把已經不在的日誌當成「已有」而略過，會重新下載。"
+        "en": "Fixed: some CR-4 watches showed “Couldn't read the watch's serial number” because the serial number stored in the watch had an extra character, or was blank or unreadable. They can now connect and sync dives. CR-4 watches with a blank or unreadable serial number are now identified by their Bluetooth address. They can sync dives, but firmware updates are not offered for them.",
+        "zh-TW": "修正：有些 CR-4 會顯示「讀不到手錶的序號，無法同步」，原因是手錶裡的序號多了一個字元，或是空白、亂碼。現在可以連線並同步日誌。序號是空白或亂碼的 CR-4，會改用手錶的藍牙位址分辨是哪一支；這類手錶可以同步日誌，但不會提供韌體更新。"
       },
-      "version": "0.2.5"
+      "version": "0.2.6"
     },
     "windows": {
       "notes": {
@@ -18,6 +18,6 @@
       "version": "0.2.4"
     }
   },
-  "published_at": "2026-12-16T02:48:26Z",
-  "sequence": 7
+  "published_at": "2026-12-30T10:15:23Z",
+  "sequence": 8
 }
